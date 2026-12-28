@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>周末陶艺入门 · 课程详情</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">周末体验课</p>
+      <h1>周末陶艺入门</h1>
+      <p class="subtitle">两天认识陶土、手捏成型，并完成第一次上釉</p>
+      <p class="intro">这是一门面向零基础学员的周末体验课。学员从认识陶土开始，用手捏的方式完成一只小碗，再了解干燥、上釉和烧成记录。页面只展示课程内容，不提供报名或支付。</p>
+    </div>
+    <img class="hero-art" src="assets/bowl.svg" alt="手捏小碗插图">
+  </header>
+
+  <main>
+    <section class="panel" aria-labelledby="goals-title">
+      <h2 id="goals-title">学习目标</h2>
+      <ul class="goals">
+        <li>能区分常见陶土的状态，并完成揉泥和排气。</li>
+        <li>能用手捏做出一只底部稳定、碗壁均匀的小碗。</li>
+        <li>能说明素烧前干燥、上釉和烧成记录各自要注意什么。</li>
+      </ul>
+    </section>
+
+    <section class="panel" aria-labelledby="outline-title">
+      <div class="outline-head">
+        <h2 id="outline-title">课程大纲</h2>
+        <p id="progress-text" class="progress-text">已完成 0 / 9 课时 · 0%</p>
+      </div>
+      <div class="progress-track" aria-hidden="true"><div id="progress-bar" class="progress-bar"></div></div>
+
+      <div class="tools">
+        <label class="search-label" for="search">搜索课时
+          <input id="search" type="search" placeholder="输入课时标题" autocomplete="off">
+        </label>
+        <label class="filter-label">
+          <input id="only-incomplete" type="checkbox">
+          只看未完成
+        </label>
+        <button id="reset" type="button">重置进度</button>
+      </div>
+
+      <p id="empty" class="empty" hidden>没有符合条件的课时。</p>
+      <div id="outline" class="outline"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="faq-title">
+      <h2 id="faq-title">常见问题</h2>
+      <details open>
+        <summary>需要自带工具吗？</summary>
+        <p>不需要。工作室会准备陶土、切割线和修坯工具。</p>
+      </details>
+      <details>
+        <summary>做坏了可以重来吗？</summary>
+        <p>可以。手捏阶段允许把陶土重新揉合后再做一次。</p>
+      </details>
+      <details>
+        <summary>作品什么时候能带走？</summary>
+        <p>烧成和冷却需要额外几天，课程当天不能带走湿坯。</p>
+      </details>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
