@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="上釉">
+  <rect width="160" height="120" rx="16" fill="#e7efe8"/>
+  <path d="M48 34h64l-8 58H56z" fill="#7ea08a"/>
+  <path d="M56 52h48l-4 32H60z" fill="#d7efe4"/>
+  <rect x="74" y="18" width="12" height="28" rx="4" fill="#c9845a"/>
+</svg>

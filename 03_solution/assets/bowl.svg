@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="手捏小碗">
+  <rect width="160" height="120" rx="16" fill="#f3e6d4"/>
+  <ellipse cx="80" cy="78" rx="46" ry="16" fill="#c9845a"/>
+  <path d="M34 62c4 28 88 28 92 0-6-22-86-22-92 0z" fill="#d9a074"/>
+  <ellipse cx="80" cy="58" rx="46" ry="14" fill="#f6efe4"/>
+  <ellipse cx="80" cy="58" rx="34" ry="8" fill="#efe2d0"/>
+</svg>
