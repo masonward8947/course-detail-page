@@ -1,0 +1,33 @@
+{
+  "course": "周末陶艺入门",
+  "subtitle": "两天认识陶土、手捏成型，并完成第一次上釉",
+  "chapters": [
+    {
+      "id": "c1",
+      "title": "认识陶土与工具",
+      "lessons": [
+        {"id": "l1", "title": "陶土的种类和含水状态", "minutes": 12},
+        {"id": "l2", "title": "工作室安全与工具清单", "minutes": 10},
+        {"id": "l3", "title": "揉泥和排气", "minutes": 16}
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "手捏成型",
+      "lessons": [
+        {"id": "l4", "title": "捏塑小碗的底部", "minutes": 18},
+        {"id": "l5", "title": "把碗壁均匀拉高", "minutes": 20},
+        {"id": "l6", "title": "修整口沿和表面", "minutes": 14}
+      ]
+    },
+    {
+      "id": "c3",
+      "title": "上釉与烧制",
+      "lessons": [
+        {"id": "l7", "title": "素烧前的干燥", "minutes": 11},
+        {"id": "l8", "title": "浸釉和刷釉", "minutes": 17},
+        {"id": "l9", "title": "看懂一次烧成记录", "minutes": 15}
+      ]
+    }
+  ]
+}
