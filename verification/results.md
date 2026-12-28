@@ -1,0 +1,40 @@
+任务编号：9574
+场景：课程详情页
+题型：Visual Coding 网站开发
+难度：中等
+与其他交付物的主题对照：本单是带搜索和本地进度记录的课程详情网页。此前交付的 20005 是 Go 微服务重构迁移工程题，主题和文件结构都不同。
+
+功能验证：在本地 http://127.0.0.1:8765/ 用无头 Chrome 执行。
+初始显示 3 个章节、9 个课时，进度为 0%。通过
+章节可以收起，也可以再展开。通过
+搜索“浸釉”只显示“浸釉和刷釉”，并展开所在章节。通过
+搜索不存在的课时时显示空状态“没有符合条件的课时。”。通过
+勾选 3 个课时后进度为“已完成 3 / 9 课时 · 33%”。通过
+刷新后进度仍为“已完成 3 / 9 课时 · 33%”。通过
+打开“只看未完成”后剩余 6 个未完成课时。通过
+重置后进度回到 0 / 9 和 0%，筛选关闭。通过
+桌面 1280 宽无横向溢出。通过
+390 像素宽视口 scrollWidth=390，clientWidth=390，无横向滚动。通过
+上述操作期间没有控制台异常或 error 日志。通过
+
+文件 SHA-256：
+0ca9fb8627ffa4213e13bf68b72071003fec96ca3440ef0cd89f7a5c34c5c3bd  01_requirements.md
+d4aade439bb183e7523ce76cf84d87a494ff467c0d4a8e03bb8dc7a020f4b4c4  02_inputs/course-copy.md
+e69f67bd6db6daa330cc1b39a07375a93c4329f5c7f0f1004f38309f252d6f25  02_inputs/desktop-reference.png
+c40c7dfa36ffb40d797bcb043b6c52777f764fecdef31f78228cbb5d9520f53a  02_inputs/illustrations/bowl.svg
+1b01d18bec6b675676e3b251837c285ab9e5c6a58ef0647952c7a6933e8fbe03  02_inputs/illustrations/clay.svg
+b44f55d66071e341e96b9a8231a14f8c20c53676a02c84cac1ff4259f01c1cc9  02_inputs/illustrations/glaze.svg
+31fa29819bcaf389732693c4f099530b40a9157f5ceb876a940fdafe287ae662  02_inputs/lessons.json
+98abd5bd702ce9620d6d67c7e8d7bf5de89465e6a5f836b5468149f7a7a9f1e3  02_inputs/mobile-reference.png
+c190c8e52c02d89771aaed68d37f6e565a0ab695c214129afe3487ac262a8505  03_solution/README.md
+92713c23916b20d0aec0de15537620ed6e109fe32879550d52014ac2baa69c70  03_solution/app.js
+c40c7dfa36ffb40d797bcb043b6c52777f764fecdef31f78228cbb5d9520f53a  03_solution/assets/bowl.svg
+1b01d18bec6b675676e3b251837c285ab9e5c6a58ef0647952c7a6933e8fbe03  03_solution/assets/clay.svg
+b44f55d66071e341e96b9a8231a14f8c20c53676a02c84cac1ff4259f01c1cc9  03_solution/assets/glaze.svg
+31fa29819bcaf389732693c4f099530b40a9157f5ceb876a940fdafe287ae662  03_solution/data/lessons.json
+96e3861c1d1dcd581d84d23548f0c3d2fce157c91d0086686a6698eb6fb9c900  03_solution/index.html
+5c592be1db81f97cd949320d36f3ad12fb03ee639c80bd6dfe18805e78a368bd  03_solution/styles.css
+8bffb567ad327e3665f2cb98a82db34c6780101fd8b29e0568f925b89bd468ab  04_rubric.md
+1b23cf7d02b3357d254b9f9c9d2903c483cdece583ca6261cf5a6181f123e708  LICENSE-MIT.txt
+deaac66c10516c0268165cedeb066884c75d2cece40e37226519ef79a4b355d9  LICENSES.md
+8676835ac6b8587b7c8a6d10734025db12c59cf5e795adf8a3d31f1473b65750  README.md
