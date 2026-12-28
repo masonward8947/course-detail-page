@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="陶土">
+  <rect width="160" height="120" rx="16" fill="#efe4d6"/>
+  <path d="M38 78c-8-22 10-46 40-48 28-2 52 16 48 38-3 18-24 28-48 26-20-2-34-6-40-16z" fill="#b56a45"/>
+  <path d="M52 62c8-10 22-14 36-10" fill="none" stroke="#e7c2a4" stroke-width="4" stroke-linecap="round"/>
+</svg>
